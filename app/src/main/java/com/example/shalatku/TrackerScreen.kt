@@ -19,6 +19,8 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.shalatku.ui.theme.ShalatkuTheme
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.fillMaxWidth
 
 @Composable
 fun TrackerScreen(
@@ -27,6 +29,7 @@ fun TrackerScreen(
     doneCount: Int,
     onToggle: (String) -> Unit,
     onClear: () -> Unit,
+    onPrayerClick: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
     LazyColumn(modifier = modifier, contentPadding = PaddingValues(16.dp)) {
@@ -45,11 +48,13 @@ fun TrackerScreen(
             Row(
                 // M11: 48dp row, and one TalkBack node that says the name and the done state.
                 modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable { onPrayerClick(prayer.name) }
                     .heightIn(min = 48.dp)
                     .semantics(mergeDescendants = true) {
                         stateDescription = if (done) "Done" else "Not done"
                     },
-                verticalAlignment = Alignment.CenterVertically
+                verticalAlignment = Alignment.CenterVertically,
             ) {
                 Checkbox(
                     checked = done,
@@ -70,6 +75,7 @@ fun TrackerScreenPreview() {
             donePrayers = listOf("Subuh", "Dzuhur"),
             doneCount = 2,
             onToggle = {},
+            onPrayerClick = {},
             onClear = {}
         )
     }
