@@ -1,8 +1,0 @@
-com.example.shalatku.app-pngs-0 C:\Users\LENOVO_LOQ\Documents\SEMESTER 5\PAB\salatku\app\build\generated\res\pngs\debug
-com.example.shalatku.app-updated_navigation_xml-1 C:\Users\LENOVO_LOQ\Documents\SEMESTER 5\PAB\salatku\app\build\generated\updated_navigation_xml\debug
-com.example.shalatku.app-packageDebugResources-2 C:\Users\LENOVO_LOQ\Documents\SEMESTER 5\PAB\salatku\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.shalatku.app-packageDebugResources-3 C:\Users\LENOVO_LOQ\Documents\SEMESTER 5\PAB\salatku\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.shalatku.app-debug-4 C:\Users\LENOVO_LOQ\Documents\SEMESTER 5\PAB\salatku\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.shalatku.app-debug-5 C:\Users\LENOVO_LOQ\Documents\SEMESTER 5\PAB\salatku\app\src\debug\res
-com.example.shalatku.app-main-6 C:\Users\LENOVO_LOQ\Documents\SEMESTER 5\PAB\salatku\app\src\main\res
-gradleHome-0 C:\Users\LENOVO_LOQ\.gradle
