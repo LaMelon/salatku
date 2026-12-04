@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.shalatku.SalatKuViewModelTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-04T00:24:51.850Z" hostname="LAPTOP-26MFAJCS" time="0.047">
+  <properties/>
+  <testcase name="togglePrayerTicksThenUnticks" classname="com.example.shalatku.SalatKuViewModelTest" time="0.031"/>
+  <testcase name="clearPrayersEmptiesTheListAndLeavesTheRestAlone" classname="com.example.shalatku.SalatKuViewModelTest" time="0.001"/>
+  <testcase name="startsEmpty" classname="com.example.shalatku.SalatKuViewModelTest" time="0.001"/>
+  <testcase name="setRoundSizeResetsCountButKeepsCompletedRounds" classname="com.example.shalatku.SalatKuViewModelTest" time="0.001"/>
+  <testcase name="the33rdTapCompletesARoundAndStartsANewOne" classname="com.example.shalatku.SalatKuViewModelTest" time="0.001"/>
+  <testcase name="separateInstancesDoNotShareState" classname="com.example.shalatku.SalatKuViewModelTest" time="0.0"/>
+  <testcase name="incrementTasbihCountsUp" classname="com.example.shalatku.SalatKuViewModelTest" time="0.0"/>
+  <testcase name="resetTasbihLeavesPrayersAndDayAlone" classname="com.example.shalatku.SalatKuViewModelTest" time="0.001"/>
+  <testcase name="aRoundEndsAtTheChosenRoundSize" classname="com.example.shalatku.SalatKuViewModelTest" time="0.0"/>
+  <testcase name="doneCountFollowsDonePrayers" classname="com.example.shalatku.SalatKuViewModelTest" time="0.0"/>
+  <testcase name="countContinuesInTheNewRound" classname="com.example.shalatku.SalatKuViewModelTest" time="0.0"/>
+  <testcase name="roundIsNotCompleteAt32Taps" classname="com.example.shalatku.SalatKuViewModelTest" time="0.001"/>
+  <testcase name="resetTasbihClearsCountAndRounds" classname="com.example.shalatku.SalatKuViewModelTest" time="0.0"/>
+  <testcase name="selectDayStoresTheIndex" classname="com.example.shalatku.SalatKuViewModelTest" time="0.0"/>
+  <testcase name="togglePrayerKeepsTickOrderAndNeverDuplicates" classname="com.example.shalatku.SalatKuViewModelTest" time="0.001"/>
+  <testcase name="roundsAccumulate" classname="com.example.shalatku.SalatKuViewModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
