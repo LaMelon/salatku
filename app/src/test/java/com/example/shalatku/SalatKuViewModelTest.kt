@@ -179,4 +179,19 @@ class SalatKuViewModelTest {
         vm.onEvent(SalatKuEvent.PrayersCleared)
         assertEquals(0, vm.state.doneCount)
     }
+
+    // --- M18: coroutines ---
+
+    @Test
+    fun hasJvmNoArgConstructorForViewModelProvider() {
+        val instance = SalatKuViewModel::class.java.getConstructor().newInstance()
+        assertEquals(SalatKuUiState(), instance.state)
+    }
+
+    @Test
+    fun cancelLoadingWhenIdleKeepsStateUnchanged() {
+        val vm = SalatKuViewModel()
+        vm.onEvent(SalatKuEvent.PrayersLoadCancelled)
+        assertEquals(SalatKuUiState(), vm.state)
+    }
 }

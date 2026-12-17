@@ -7,4 +7,7 @@ sealed interface SalatKuEvent {
     data object TasbihIncremented : SalatKuEvent
     data object TasbihReset : SalatKuEvent
     data class RoundSizeSelected(val size: Int) : SalatKuEvent
+    data object PrayersLoadRequested : SalatKuEvent
+    data object PrayersLoadRequestedWithFailure : SalatKuEvent
+    data object PrayersLoadCancelled : SalatKuEvent
 }

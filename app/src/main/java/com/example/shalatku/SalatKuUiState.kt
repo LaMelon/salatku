@@ -7,6 +7,10 @@ data class SalatKuUiState(
     val tasbihCount: Int = 0,
     val completedRounds: Int = 0,
     val roundSize: Int = 33,
+    val isLoading: Boolean = false,
+    val errorMessage: String? = null,
+    val reminder: String? = null,
+    val qiblaDirection: Double? = null,
 ) {
     val doneCount: Int
         get() = donePrayers.size
