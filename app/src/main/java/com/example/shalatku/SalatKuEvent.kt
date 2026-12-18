@@ -10,4 +10,6 @@ sealed interface SalatKuEvent {
     data object PrayersLoadRequested : SalatKuEvent
     data object PrayersLoadRequestedWithFailure : SalatKuEvent
     data object PrayersLoadCancelled : SalatKuEvent
+    data class CalculationMethodSelected(val method: Int) : SalatKuEvent
+    data object QiblaLoadRequested : SalatKuEvent
 }

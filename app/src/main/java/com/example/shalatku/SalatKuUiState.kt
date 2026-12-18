@@ -11,6 +11,8 @@ data class SalatKuUiState(
     val errorMessage: String? = null,
     val reminder: String? = null,
     val qiblaDirection: Double? = null,
+    val calculationMethod: Int = 2, // 2 = ISNA, 4 = Umm Al-Qura, 20 = Kemenag RI
+    val locationLabel: String? = null,
 ) {
     val doneCount: Int
         get() = donePrayers.size
